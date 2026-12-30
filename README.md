@@ -10,7 +10,7 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/CutGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/CutGeek/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4)](#download)
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=cutgeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Download](#download) · [What it does](#what-it-does) · [The models](#the-models) · [Requirements](#requirements)
@@ -31,14 +31,14 @@ Drop a photograph in and CutGeek writes out a copy with the background removed -
 flat colour, or the original blurred behind the subject. It runs the U²-Net and IS-Net models
 locally through the ONNX runtime. No account, no server, no upload, no credits.
 
-Part of the [TechyGeeksHome](https://techygeekshome.info/geek-tools/) range.
+Part of the [TechyGeeksHome](https://techygeekshome.info/geek-tools/?utm_source=github&utm_medium=referral&utm_campaign=cutgeek) range.
 
 ---
 
 ## Download
 
 **[Download the latest release](https://github.com/techygeekshome/CutGeek/releases/latest)**, or read about it on the
-**[CutGeek product page](https://techygeekshome.info/cutgeek/)**.
+**[CutGeek product page](https://techygeekshome.info/cutgeek/?utm_source=github&utm_medium=referral&utm_campaign=cutgeek)**.
 
 Windows 10 or 11, 64-bit. Nothing else to install.
 

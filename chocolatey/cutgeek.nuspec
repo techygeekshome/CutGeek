@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>cutgeek</id>
-    <version>1.0.1</version>
+    <version>1.1.0</version>
     <title>CutGeek</title>
     <authors>TechyGeeksHome</authors>
     <owners>techygeekshome</owners>
@@ -22,7 +22,7 @@ behind a subscription. This one does not.
 
 Open source under GPL-3.0. The .NET 8 runtime is bundled, so there is nothing to install first.</description>
     <summary>Free offline background remover for Windows - full resolution, no uploads, no watermark</summary>
-    <releaseNotes>https://github.com/techygeekshome/CutGeek/releases/tag/v1.0.1</releaseNotes>
+    <releaseNotes>https://github.com/techygeekshome/CutGeek/releases/tag/v1.1.0</releaseNotes>
     <copyright>Copyright (c) 2026 TechyGeeksHome</copyright>
     <tags>cutgeek background-removal cutout image-editing transparent-png offline windows foss</tags>
     <projectSourceUrl>https://github.com/techygeekshome/CutGeek</projectSourceUrl>

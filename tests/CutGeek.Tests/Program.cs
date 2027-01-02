@@ -2,6 +2,9 @@ using CutGeek.Core.Models;
 using CutGeek.Core.Services;
 using SkiaSharp;
 
+foreach (var (name, ok) in SharedChecks.All())
+    if (!ok) throw new Exception("Shared check failed: " + name);
+
 // A plain console program rather than a test framework, so `dotnet run` proves the build on any
 // machine with nothing installed. Same shape as the checks in DriverGeek and CleanGeek.
 

@@ -22,6 +22,14 @@ internal static class AppFacts
         ProductUrl = "https://techygeekshome.info/cutgeek/",
         IconUri = "avares://CutGeek/Assets/cutgeek.png",
         LicenceLine = "Free to use, including at work. GPL-3.0. No paid tier, ever.",
+        Guides = new[]
+        {
+            new Guide("Save WebP pictures as JPG or PNG", "https://techygeekshome.info/image-format-saver-save-webp-as-jpg-png/"),
+            new Guide("Post photos to Instagram from a PC", "https://techygeekshome.info/how-to-post-photos-and-videos-to-instagram-from-a-desktop-browser-2026/"),
+            new Guide("Copy text from any picture", "https://techygeekshome.info/textgeek-copy-text-from-images/"),
+            new Guide("Make a text portrait in Photoshop", "https://techygeekshome.info/photoshop-text-portrait-tutorial/"),
+            new Guide("Turn photos into a vertical video", "https://techygeekshome.info/reelgeek-free-photo-to-vertical-video-windows/")
+        },
         Credits = new[]
         {
             new Credit("U^2-Net", "Apache-2.0", "https://github.com/xuebinqin/U-2-Net"),
